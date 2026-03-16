@@ -1,0 +1,22 @@
+# Build artifacts
+bin/
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# Local/runtime
+.env
+*.db
+*.db-shm
+*.db-wal
+tmp/
+uploads/
+transcoded/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
